@@ -49,7 +49,7 @@
 
 ## 🌐 Connect With Me
 
-- 📸 Instagram: [@i.t.z_rik_095](https://www.instagram.com/i.t.z_rik_095/)
+- 📸 Instagram: [@amitsau773](https://www.instagram.com/amitsau773/)
 - 💼 LinkedIn: <!-- Add your LinkedIn URL here later -->
 - 💻 GitHub: [gorairik532](https://github.com/gorairik532)
 
