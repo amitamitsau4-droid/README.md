@@ -42,7 +42,7 @@
 🌐 Connect With Me
 
 - 📸 Instagram:[@amitsau773](https://www.instagram.com/amitsau773/)
-- 💼 LinkedIn:Add your LinkedIn profile URL here.
+- 💼 LinkedIn: 
 - 💻 GitHub:"amitamitsau4-droid" (https://github.com/amitamitsau4-droid)
 
 
