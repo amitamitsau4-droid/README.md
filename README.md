@@ -27,8 +27,8 @@
 <div align="center">
   
 <img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode&theme=dark" />
----
-</div>
+
+</div>---
 
 📊 GitHub Statistics
 
