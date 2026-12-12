@@ -51,8 +51,7 @@
 
 - 📸 Instagram: [@amitsau773](https://www.instagram.com/amitsau773/)
 - 💼 LinkedIn: <!-- Add your LinkedIn URL here later -->
-- 💻 GitHub: [gorairik532](https://github.com/gorairik532)
-
+- 💻 GitHub: [amitamitsau4-droid](https://github.com/amitamitsau4-droid)
 ---
 
 <div align="center">
