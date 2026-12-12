@@ -4,12 +4,11 @@
   #𝘼𝙈𝙄𝙏 𝙎𝘼𝙐
 
 💻 Computer Science & Technology Student
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Learning+New+Technologies;Building+My+Coding+Journey;Future+Software+Developer" />
 
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amitsau773/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-amitamitsau4--droid-181717?style=for-the-badge&logo=github)" (https://github.com/amitamitsau4-droid)
+[![GitHub](https://img.shields.io/badge/GitHub-amitamitsau4--droid-181717?style=for-the-badge&logo=github)(https://github.com/amitamitsau4-droid)
 
 </div>---
 
