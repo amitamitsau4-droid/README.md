@@ -2,7 +2,7 @@
 
 <img src="./profile.jpg.jpeg" width="170" alt="Rik Gorai"/>
 
-# 𝙍𝙄𝙆 𝙂𝙊𝙍𝘼𝙄
+# AMIT SAU
 
 ### 💻 Computer Science & Technology Student
 
