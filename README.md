@@ -9,7 +9,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amitsau773/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-amitamitsau4-droid-181717?style=for-the-badge&logo=github)](https://github.com/amitamitsau4-droid)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amitamitsau4-droid)
 
 </div>
 
