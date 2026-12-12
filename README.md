@@ -1,63 +1,38 @@
-<div align="center">
+<div align="center"><img src="./profile.jpg.jpeg" width="170" alt="Amit Sau"/>𝘼𝙈𝙄𝙏 𝙎𝘼𝙐
 
-<img src="./profile.jpg.jpeg" width="170" alt="Rik Gorai"/>
+💻 Computer Science & Technology Student
 
-# AMIT SAU
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Learning+New+Technologies;Building+My+Coding+Journey;Future+Software+Developer" />""GitHub" (https://img.shields.io/badge/GitHub-amitamitsau4--droid-181717?style=for-the-badge&logo=github)" (https://github.com/amitamitsau4-droid)
 
-### 💻 Computer Science & Technology Student
+</div>---
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Learning+New+Technologies;Building+My+Coding+Journey;Future+Software+Developer" />
-
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amitsau773/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-amitamitsau4-droid-181717?style=for-the-badge&logo=github)](https://github.com/amitamitsau4-droid)
-</div>
-
----
-
-## 👨‍💻 About Me
+👨‍💻 About Me
 
 - 🎓 Computer Science & Technology Student.
 - 💻 Interested in Programming and Web Development.
-- 🌱 Currently exploring C, Python and JavaScript.
+- 🌱 Currently learning C, Python, HTML, CSS and JavaScript.
 - 🎨 Love creating beautiful and interactive websites.
-- 🚀 Always learning and improving my skills.
+- 🚀 Always learning and improving my programming skills.
+- 💡 Passionate about building creative digital projects.
 
-## 🛠️ Languages & Tools
+🛠️ Languages & Tools
 
-<div align="center">
+<div align="center"><img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode&theme=dark" /></div>---
 
-<img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode&theme=dark" />
+📊 GitHub Statistics
 
-</div>
+<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=amitamitsau4-droid&show_icons=true&theme=tokyonight&hide_border=true" /><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitamitsau4-droid&layout=compact&theme=tokyonight&hide_border=true" /><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=amitamitsau4-droid&theme=tokyonight&hide_border=true" /></div>---
 
----
+🌐 Connect With Me
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=gorairik532&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gorairik532&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=gorairik532&theme=tokyonight&hide_border=true" />
-
-</div>
+- 💻 GitHub: "amitamitsau4-droid" (https://github.com/amitamitsau4-droid)
+- 📸 Instagram: Add your Instagram username here.
+- 💼 LinkedIn: Add your LinkedIn profile URL here.
 
 ---
 
-## 🌐 Connect With Me
+<div align="center">✨ Thanks for visiting my profile!
 
-- 📸 Instagram: [@amitsau773](https://www.instagram.com/amitsau773/)
-- 💼 LinkedIn: <!-- Add your LinkedIn URL here later -->
-- 💻 GitHub: [amitamitsau4-droid](https://github.com/amitamitsau4-droid)
----
-
-<div align="center">
-
-### ✨ Thanks for visiting my profile!
-
-**Keep Learning | Keep Building | Keep Growing 🚀**
+Keep Learning | Keep Building | Keep Growing 🚀
 
 </div>
