@@ -31,13 +31,13 @@
 </div>
 
 📊 GitHub Statistics
-
+---
 <div align="center">
   
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=amitamitsau4-droid&show_icons=true&theme=tokyonight&hide_border=true" /><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitamitsau4-droid&layout=compact&theme=tokyonight&hide_border=true" /><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=amitamitsau4-droid&theme=tokyonight&hide_border=true" />
 
 </div>
-
+---
 🌐 Connect With Me
 
 - 📸 Instagram:[@amitsau773](https://www.instagram.com/amitsau773/)
