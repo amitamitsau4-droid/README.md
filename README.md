@@ -28,7 +28,7 @@
   
 <img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode&theme=dark" />
 
-</div>---
+</div>
 
 📊 GitHub Statistics
 
@@ -36,7 +36,7 @@
   
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=amitamitsau4-droid&show_icons=true&theme=tokyonight&hide_border=true" /><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitamitsau4-droid&layout=compact&theme=tokyonight&hide_border=true" /><img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=amitamitsau4-droid&theme=tokyonight&hide_border=true" />
 
-</div>---
+</div>
 
 🌐 Connect With Me
 
@@ -44,7 +44,6 @@
 - 💼 LinkedIn:Add your LinkedIn profile URL here.
 - 💻 GitHub:"amitamitsau4-droid" (https://github.com/amitamitsau4-droid)
 
----
 
 <div align="center">
 ✨ Thanks for visiting my profile!
